@@ -31,3 +31,6 @@ out/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Yalnızca README ekran görüntüleri
+!docs/screenshots/*.png

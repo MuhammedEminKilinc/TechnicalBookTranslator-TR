@@ -79,7 +79,7 @@ rem --- 0) Sanal ortam, dinamik surum ve yerel model adi ---
 if not exist ".venv\Scripts\techbook-tr.exe" (
     echo %C_RED%[HATA]%C_RESET% .venv sanal ortami bulunamadi.
     echo        Proje klasorunde kurulum adimlarini tamamlayin:
-    echo        py -3.12 -m venv .venv ^&^& .venv\Scripts\pip install -e ".[all]"
+    echo        py -3.12 -m venv .venv ^&^& .venv\Scripts\pip install -e ".[web]"
     echo.
     pause
     exit /b 1

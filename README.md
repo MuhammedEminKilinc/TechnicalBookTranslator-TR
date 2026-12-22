@@ -78,6 +78,27 @@ tests/
   unit/, integration/
 ```
 
+## Hızlı kurulum (tek komut)
+
+Windows 10/11, PowerShell. Git ve Python 3.12+ kuruluysa (`winget install Git.Git Python.Python.3.12`):
+
+```powershell
+git clone https://github.com/MuhammedEminKilinc/TechnicalBookTranslator-TR.git; cd TechnicalBookTranslator-TR; powershell -ExecutionPolicy Bypass -File .\kurulum.ps1
+```
+
+`kurulum.ps1` `.venv` oluşturur, paketi web arayüzüyle kurar ve sürümü doğrular. Sonra
+`.\Baslat.bat` ile arayüzü açın (LLM'siz deneme için `.\Baslat.bat --demo`). Yerel modeli de
+indirmek için betiği `-Model` ile çalıştırın (`ollama pull qwen3:8b`). Adım adım kurulum aşağıdadır.
+
+## Ekran görüntüleri
+
+Görüntüler LLM'siz demo modunda (`techbook-tr web --fake`), sentetik örnek kitapla alınmıştır;
+"Son çevrilen" satırındaki metin demo çıktısıdır, gerçek çeviri kalitesini göstermez.
+
+![Yeni çeviri ekranı: PDF yükleme, alan, kaynak dil, çıktı modu ve sözlük seçenekleri](docs/screenshots/yeni-ceviri.png)
+
+![Canlı takip: 5 aşamalı ilerleme, kalite puanı ve QA özeti](docs/screenshots/canli-takip.png)
+
 ## Kurulum (adım adım)
 
 Aşağıdaki adımlar Windows 10/11 (PowerShell) içindir; Linux/macOS komutları her adımın
