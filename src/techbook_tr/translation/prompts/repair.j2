@@ -1,0 +1,15 @@
+The Turkish translation below (source language: {{ source_lang | default('English') }}) needs a targeted correction.
+
+Source block:
+[b001]{{ source }}[/b001]
+
+Current translation:
+[b001]{{ previous }}[/b001]
+
+Required corrections:
+{% for f in fixes %}- {{ f }}
+{% endfor %}{% if terms %}
+Glossary ({{ source_lang | default('English') }} → Turkish):
+{{ terms }}
+{% endif %}
+Answer with the complete corrected Turkish translation as [b001]...[/b001].

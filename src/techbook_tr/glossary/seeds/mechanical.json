@@ -1,0 +1,2823 @@
+{
+  "version": 1,
+  "domain": {
+    "domain": "mechanical",
+    "rule_profiles": [
+      "mechanical"
+    ],
+    "subdomains": [],
+    "audience": null,
+    "tone": "neutral",
+    "style_notes": [
+      "Makine tasarımı, teknik resim, mukavemet"
+    ]
+  },
+  "entries": [
+    {
+      "source": "accumulator",
+      "target": "akümülatör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "back plate",
+      "target": "arka plaka",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "bearing",
+      "target": "rulman",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "belt",
+      "target": "kayış",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "bending",
+      "target": "eğilme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "bolt",
+      "target": "cıvata",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "brake",
+      "target": "fren",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "center of gravity",
+      "target": "ağırlık merkezi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "chain",
+      "target": "zincir",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "clutch",
+      "target": "kavrama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "coil spring",
+      "target": "helezon yay",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "compression",
+      "target": "basma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "connecting rod",
+      "target": "bağlantı kolu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "coupling",
+      "target": "kaplin",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "crankshaft",
+      "target": "krank mili",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "drain plug",
+      "target": "boşaltma tapası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "efficiency",
+      "target": "verim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "encoder",
+      "target": "enkoder",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "flange",
+      "target": "flanş",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "flywheel",
+      "target": "volan",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "foot-pound",
+      "target": "fit-libre",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": "tork birimi (ft-lb)",
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "friction",
+      "target": "sürtünme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ft",
+      "target": null,
+      "policy": "keep",
+      "pos": null,
+      "case_sensitive": true,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ft-lb",
+      "target": "fit-libre",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": "tork birimi kısaltması (ft-lbs dahil); foot-pound ile uyumlu",
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "gauge",
+      "target": "ölçüm cihazı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "gear",
+      "target": "dişli",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "gear ratio",
+      "target": "dişli oranı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "gearbox",
+      "target": "dişli kutusu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "hex head bolt",
+      "target": "altıgen başlı cıvata",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "hydraulic cylinder",
+      "target": "hidrolik silindir",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "hydraulic pump",
+      "target": "hidrolik pompa",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "keyway",
+      "target": "kama yuvası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "lb",
+      "target": null,
+      "policy": "keep",
+      "pos": null,
+      "case_sensitive": true,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "load",
+      "target": "yük",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "lubrication",
+      "target": "yağlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "lubrication system",
+      "target": "yağlama sistemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "moment of inertia",
+      "target": "atalet momenti",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "mounting angle",
+      "target": "montaj açısı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "noise",
+      "target": "gürültü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "nut",
+      "target": "somun",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "oil reservoir",
+      "target": "yağ haznesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "planetary gear reducer",
+      "target": "gezegen dişli redüktörü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "pneumatic cylinder",
+      "target": "pnömatik silindir",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "pound",
+      "target": "libre",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": "kütle/kuvvet birimi (lb)",
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "power",
+      "target": "güç",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "pressure",
+      "target": "basınç",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "pulley",
+      "target": "kasnak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "reducer",
+      "target": "redüktör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "rivet",
+      "target": "perçin",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "rotational speed",
+      "target": "dönme hızı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "safety factor",
+      "target": "emniyet katsayısı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "screw",
+      "target": "vida",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "seal",
+      "target": "conta",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "sealing",
+      "target": "sızdırmazlık",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "sensor",
+      "target": "sensör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "servo motor",
+      "target": "servo motor",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "shaft",
+      "target": "mil",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "slinger ring",
+      "target": "yağ savurma halkası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "socket head cap screw",
+      "target": "içten altıgen başlı cıvata",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "solenoid valve",
+      "target": "solenoid valf",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "spring",
+      "target": "yay",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "spring return",
+      "target": "yaylı geri dönüş",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "strain",
+      "target": "gerinim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "stress",
+      "target": "gerilme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "stress concentration",
+      "target": "gerilme yığılması",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "stud bolt",
+      "target": "saplama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "tension",
+      "target": "çekme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "tolerance",
+      "target": "tolerans",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "torque",
+      "target": "tork",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "torsion",
+      "target": "burulma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "vibration",
+      "target": "titreşim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "washer",
+      "target": "pul",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ねじ",
+      "target": "vida",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ねじり",
+      "target": "burulma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ばね",
+      "target": "yay",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ひずみ",
+      "target": "gerinim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "アキュムレータ",
+      "target": "akümülatör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "エアシリンダ",
+      "target": "pnömatik silindir",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "エンコーダ",
+      "target": "enkoder",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "カップリング",
+      "target": "kaplin",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "キー溝",
+      "target": "kama yuvası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ギアボックス",
+      "target": "dişli kutusu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ギア比",
+      "target": "dişli oranı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "クラッチ",
+      "target": "kavrama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "クランク軸",
+      "target": "krank mili",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ゲージ",
+      "target": "ölçüm cihazı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "コネクティングロッド",
+      "target": "bağlantı kolu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "サーボモータ",
+      "target": "servo motor",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "シール",
+      "target": "conta",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "スタッドボルト",
+      "target": "saplama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "センサ",
+      "target": "sensör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "チェーン",
+      "target": "zincir",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "トルク",
+      "target": "tork",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ナット",
+      "target": "somun",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "フライホイール",
+      "target": "volan",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "フランジ",
+      "target": "flanş",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ブレーキ",
+      "target": "fren",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "プーリ",
+      "target": "kasnak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ベルト",
+      "target": "kayış",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ボルト",
+      "target": "cıvata",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "リベット",
+      "target": "perçin",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "ワッシャ",
+      "target": "pul",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "传动比",
+      "target": "dişli oranı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "传动轴",
+      "target": "mil",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "传感器",
+      "target": "sensör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "伺服电机",
+      "target": "servo motor",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "公差",
+      "target": "tolerans",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "六角ボルト",
+      "target": "altıgen başlı cıvata",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "六角头螺栓",
+      "target": "altıgen başlı cıvata",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "六角穴付きボルト",
+      "target": "içten altıgen başlı cıvata",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "内六角螺钉",
+      "target": "içten altıgen başlı cıvata",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "减速机",
+      "target": "redüktör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "出力",
+      "target": "güç",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "制动器",
+      "target": "fren",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "功率",
+      "target": "güç",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "効率",
+      "target": "verim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "压力",
+      "target": "basınç",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "压缩",
+      "target": "basma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "双头螺栓",
+      "target": "saplama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "变速箱",
+      "target": "dişli kutusu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "噪声",
+      "target": "gürültü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "回転数",
+      "target": "dönme hızı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "圧力",
+      "target": "basınç",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "圧縮",
+      "target": "basma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "垫圈",
+      "target": "pul",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "安全率",
+      "target": "emniyet katsayısı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "安全系数",
+      "target": "emniyet katsayısı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "密封",
+      "target": "sızdırmazlık",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "密封件",
+      "target": "conta",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "密封圈",
+      "target": "conta",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "应力集中",
+      "target": "gerilme yığılması",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "应变",
+      "target": "gerinim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "引張",
+      "target": "çekme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "弯曲",
+      "target": "eğilme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "弹簧",
+      "target": "yay",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "応力集中",
+      "target": "gerilme yığılması",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "慣性モーメント",
+      "target": "atalet momenti",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "扭矩",
+      "target": "tork",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "扭转",
+      "target": "burulma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "拉伸",
+      "target": "çekme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "振动",
+      "target": "titreşim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "振動",
+      "target": "titreşim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "摩擦",
+      "target": "sürtünme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "效率",
+      "target": "verim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "曲げ",
+      "target": "eğilme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "曲軸",
+      "target": "krank mili",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "曲轴",
+      "target": "krank mili",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "歯車",
+      "target": "dişli",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "气缸",
+      "target": "pnömatik silindir",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "油圧シリンダ",
+      "target": "hidrolik silindir",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "油圧ポンプ",
+      "target": "hidrolik pompa",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "法兰",
+      "target": "flanş",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "润滑系统",
+      "target": "yağlama sistemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "液压泵",
+      "target": "hidrolik pompa",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "液压缸",
+      "target": "hidrolik silindir",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "減速機",
+      "target": "redüktör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "潤滑システム",
+      "target": "yağlama sistemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "电磁阀",
+      "target": "solenoid valf",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "皮带",
+      "target": "kayış",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "皮带轮",
+      "target": "kasnak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "离合器",
+      "target": "kavrama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "编码器",
+      "target": "enkoder",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "联轴器",
+      "target": "kaplin",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "荷重",
+      "target": "yük",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "蓄能器",
+      "target": "akümülatör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "螺栓",
+      "target": "cıvata",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "螺母",
+      "target": "somun",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "螺钉",
+      "target": "vida",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "行星减速机",
+      "target": "gezegen dişli redüktörü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "负荷",
+      "target": "yük",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "軸受",
+      "target": "rulman",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "转动惯量",
+      "target": "atalet momenti",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "转速",
+      "target": "dönme hızı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "轴承",
+      "target": "rulman",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "载荷",
+      "target": "yük",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "连杆",
+      "target": "bağlantı kolu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "遊星減速機",
+      "target": "gezegen dişli redüktörü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "重心",
+      "target": "ağırlık merkezi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "量具",
+      "target": "ölçüm cihazı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "铆钉",
+      "target": "perçin",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "链条",
+      "target": "zincir",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "键槽",
+      "target": "kama yuvası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "電磁弁",
+      "target": "solenoid valf",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "飞轮",
+      "target": "volan",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "騒音",
+      "target": "gürültü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "齿轮",
+      "target": "dişli",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    },
+    {
+      "source": "齿轮箱",
+      "target": "dişli kutusu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechanical"
+      ]
+    }
+  ],
+  "seeded_from": []
+}

@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.techbook_tr/
+dist/
+build/
+# Gerçek kitaplar telifli: repoya girmez
+books/
+*.pdf
+!tests/fixtures/*.pdf
+.hypothesis/
+
+out/
+
+# Gizli anahtarlar (DeepL vb.) asla repoya girmez
+.env
+.env.*
+*.key
+
+# Yerel veri, günlük ve ekran görüntüleri repoya girmez
+*.sqlite*
+*.db
+*.log
+*.png
+*.jpg
+
+# İşletim sistemi dosyaları
+Thumbs.db
+Desktop.ini
+.DS_Store

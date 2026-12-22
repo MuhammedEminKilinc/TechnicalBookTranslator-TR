@@ -1,0 +1,1128 @@
+{
+  "version": 1,
+  "domain": {
+    "domain": "electrical",
+    "rule_profiles": [
+      "electrical"
+    ],
+    "subdomains": [],
+    "audience": null,
+    "tone": "neutral",
+    "style_notes": [
+      "Elektrik makineleri, motor kontrol, tesisat"
+    ]
+  },
+  "entries": [
+    {
+      "source": "CEMF",
+      "target": "zıt EMK",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": true,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "armature",
+      "target": "endüvi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "brush",
+      "target": "fırça",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "brushholder",
+      "target": "fırça tutucu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "capacitor",
+      "target": "kondansatör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "centrifugal switch",
+      "target": "merkezkaç anahtar",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "commutator",
+      "target": "komütatör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "compound motor",
+      "target": "kompunt motor",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "contactor",
+      "target": "kontaktör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "counter electromotive force",
+      "target": "zıt elektromotor kuvvet",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "field winding",
+      "target": "alan sargısı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "ft",
+      "target": null,
+      "policy": "keep",
+      "pos": null,
+      "case_sensitive": true,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "full-load current",
+      "target": "tam yük akımı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "horsepower",
+      "target": "beygir gücü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "hp",
+      "target": null,
+      "policy": "keep",
+      "pos": null,
+      "case_sensitive": true,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "induction motor",
+      "target": "asenkron motor",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "interpole",
+      "target": "yardımcı kutup",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "overload relay",
+      "target": "aşırı yük rölesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "pole",
+      "target": "kutup",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "power factor",
+      "target": "güç faktörü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "rotor",
+      "target": "rotor",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "rpm",
+      "target": null,
+      "policy": "keep",
+      "pos": null,
+      "case_sensitive": true,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "series motor",
+      "target": "seri motor",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "shunt motor",
+      "target": "şönt motor",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "slip",
+      "target": "kayma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "squirrel-cage rotor",
+      "target": "sincap kafesli rotor",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "starting current",
+      "target": "kalkış akımı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "stator",
+      "target": "stator",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "synchronous speed",
+      "target": "senkron hız",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "torque",
+      "target": "tork",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "winding",
+      "target": "sargı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "foot-pound",
+      "target": "fit-libre",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": "tork birimi (ft-lb)",
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "pound",
+      "target": "libre",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": "kütle/kuvvet birimi (lb)",
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "ft-lb",
+      "target": "fit-libre",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": "tork birimi kısaltması (ft-lbs dahil); foot-pound ile uyumlu",
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "arc barrier",
+      "target": "ark bariyeri",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "blowout coil",
+      "target": "ark söndürme bobini",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "magnetic blowout coil",
+      "target": "manyetik ark söndürme bobini",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "nameplate",
+      "target": "anma plakası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "knockout",
+      "target": "kırılabilir delik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "power contact",
+      "target": "güç kontağı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "contact",
+      "target": "kontak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "contact arm",
+      "target": "kontak kolu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "silver alloy contact",
+      "target": "gümüş alaşımlı kontak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "bakelite",
+      "target": "bakalit",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "conduit",
+      "target": "kablo borusu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "conduit opening",
+      "target": "kablo borusu girişi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "drum-reversing switch",
+      "target": "kam tamburlu yön değiştirme anahtarı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "slot",
+      "target": "oluk",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "slotted",
+      "target": "oluklu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "slotless",
+      "target": "oluksuz",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "coreless",
+      "target": "çekirdeksiz",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "moving-coil",
+      "target": "hareketli bobinli",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "flux",
+      "target": "akı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "flux density",
+      "target": "akı yoğunluğu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "magnet",
+      "target": "mıknatıs",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "permanent magnet",
+      "target": "sabit mıknatıs",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "permanent-magnet",
+      "target": "sabit mıknatıs",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "ferrite magnet",
+      "target": "ferrit mıknatıs",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "coercive force",
+      "target": "koersitif kuvvet",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "loss",
+      "target": "kayıp",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "supply",
+      "target": "besleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "emitter",
+      "target": "emiter",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "driven",
+      "target": "sürülen",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "deadpoint",
+      "target": "ölü nokta",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "tachogenerator",
+      "target": "takojeneratör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "transfer function",
+      "target": "transfer fonksiyonu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "terminal voltage",
+      "target": "uç gerilimi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "cogging",
+      "target": "vuruntu",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "inertia",
+      "target": "eylemsizlik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "brushless",
+      "target": "fırçasız",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "back-e.m.f.",
+      "target": "geri EMK",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "rubber",
+      "target": "kauçuk",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "graphite",
+      "target": "grafit",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    },
+    {
+      "source": "armature resistance",
+      "target": "endüvi direnci",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electrical"
+      ]
+    }
+  ],
+  "seeded_from": []
+}

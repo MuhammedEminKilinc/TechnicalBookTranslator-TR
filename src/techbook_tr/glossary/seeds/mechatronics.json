@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "domain": {
+    "domain": "mechatronics",
+    "rule_profiles": [
+      "mechatronics"
+    ],
+    "subdomains": [],
+    "audience": null,
+    "tone": "neutral",
+    "style_notes": [
+      "Sensör, aktüatör, PLC, pnömatik/hidrolik"
+    ]
+  },
+  "entries": [
+    {
+      "source": "HMI",
+      "target": null,
+      "policy": "keep",
+      "pos": null,
+      "case_sensitive": true,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechatronics"
+      ]
+    },
+    {
+      "source": "PLC",
+      "target": null,
+      "policy": "keep",
+      "pos": null,
+      "case_sensitive": true,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechatronics"
+      ]
+    },
+    {
+      "source": "actuator",
+      "target": "aktüatör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechatronics"
+      ]
+    },
+    {
+      "source": "encoder",
+      "target": "enkoder",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechatronics"
+      ]
+    },
+    {
+      "source": "ladder diagram",
+      "target": "merdiven diyagramı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechatronics"
+      ]
+    },
+    {
+      "source": "limit switch",
+      "target": "sınır anahtarı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechatronics"
+      ]
+    },
+    {
+      "source": "pneumatic cylinder",
+      "target": "pnömatik silindir",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechatronics"
+      ]
+    },
+    {
+      "source": "proximity sensor",
+      "target": "yaklaşım sensörü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechatronics"
+      ]
+    },
+    {
+      "source": "sensor",
+      "target": "sensör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechatronics"
+      ]
+    },
+    {
+      "source": "servo motor",
+      "target": "servo motor",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechatronics"
+      ]
+    },
+    {
+      "source": "solenoid valve",
+      "target": "solenoid valf",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechatronics"
+      ]
+    },
+    {
+      "source": "stepper motor",
+      "target": "adım motoru",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "mechatronics"
+      ]
+    }
+  ],
+  "seeded_from": []
+}

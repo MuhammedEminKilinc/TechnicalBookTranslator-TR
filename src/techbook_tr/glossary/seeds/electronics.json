@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "domain": {
+    "domain": "electronics",
+    "rule_profiles": [
+      "electronics"
+    ],
+    "subdomains": [],
+    "audience": null,
+    "tone": "neutral",
+    "style_notes": [
+      "Elektronik devreler, gömülü sistemler"
+    ]
+  },
+  "entries": [
+    {
+      "source": "LED",
+      "target": null,
+      "policy": "keep",
+      "pos": null,
+      "case_sensitive": true,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "PCB",
+      "target": null,
+      "policy": "keep",
+      "pos": null,
+      "case_sensitive": true,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "amplifier",
+      "target": "yükselteç",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "capacitor",
+      "target": "kondansatör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "diode",
+      "target": "diyot",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "ground",
+      "target": "toprak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "inductor",
+      "target": "bobin",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "microcontroller",
+      "target": "mikrodenetleyici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "operational amplifier",
+      "target": "işlemsel yükselteç",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "printed circuit board",
+      "target": "baskılı devre kartı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "pull-up resistor",
+      "target": "pull-up direnci",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "resistor",
+      "target": "direnç",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "sensor",
+      "target": "sensör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "transistor",
+      "target": "transistör",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    },
+    {
+      "source": "voltage regulator",
+      "target": "gerilim regülatörü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "electronics"
+      ]
+    }
+  ],
+  "seeded_from": []
+}

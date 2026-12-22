@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "domain": {
+    "domain": "programming",
+    "rule_profiles": [
+      "programming"
+    ],
+    "subdomains": [],
+    "audience": null,
+    "tone": "neutral",
+    "style_notes": [
+      "Programlama, yazılım mühendisliği"
+    ]
+  },
+  "entries": [
+    {
+      "source": "API",
+      "target": null,
+      "policy": "keep",
+      "pos": null,
+      "case_sensitive": true,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "programming"
+      ]
+    },
+    {
+      "source": "array",
+      "target": "dizi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "programming"
+      ]
+    },
+    {
+      "source": "class",
+      "target": "sınıf",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "programming"
+      ]
+    },
+    {
+      "source": "compiler",
+      "target": "derleyici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "programming"
+      ]
+    },
+    {
+      "source": "function",
+      "target": "fonksiyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "programming"
+      ]
+    },
+    {
+      "source": "interrupt",
+      "target": "kesme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "programming"
+      ]
+    },
+    {
+      "source": "library",
+      "target": "kütüphane",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "programming"
+      ]
+    },
+    {
+      "source": "loop",
+      "target": "döngü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "programming"
+      ]
+    },
+    {
+      "source": "object",
+      "target": "nesne",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "programming"
+      ]
+    },
+    {
+      "source": "pointer",
+      "target": "işaretçi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "programming"
+      ]
+    },
+    {
+      "source": "thread",
+      "target": null,
+      "policy": "keep",
+      "pos": null,
+      "case_sensitive": true,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "programming"
+      ]
+    },
+    {
+      "source": "variable",
+      "target": "değişken",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "programming"
+      ]
+    }
+  ],
+  "seeded_from": []
+}

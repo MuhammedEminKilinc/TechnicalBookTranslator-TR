@@ -1,0 +1,12 @@
+{% if terms %}Glossary ({{ source_lang | default('English') }} → Turkish):
+{{ terms }}
+
+{% endif %}{% if context %}Preceding text, already translated (for consistent terminology and tone):
+{% for c in context %}{{ c }}
+{% endfor %}
+{% endif %}{% if table %}The blocks below are the cells of one table, in row order: header cells first. Keep every cell short, in the style of a table, and use the same term for the same word in every cell.
+
+{% endif %}{% if figure %}The blocks below are short labels printed inside one technical figure (parts, controls, signals of a machine or circuit). Translate each label as the concise Turkish parts-list name that engineers use, keeping its words together as one noun phrase; the labels belong to the same figure, so read them together for the meaning of each word.
+
+{% endif %}Translate the following blocks into Turkish and answer with the tagged blocks only:
+{{ tagged }}

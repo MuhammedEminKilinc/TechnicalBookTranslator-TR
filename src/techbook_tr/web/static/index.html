@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechnicalBookTranslator-TR</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6fde'/%3E%3Ctext x='16' y='22' font-size='15' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3ETR%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><span class="logo">TR</span><span>TechnicalBookTranslator<b>-TR</b></span><span id="ver-badge" class="ver-pill" hidden></span></a>
+  <nav>
+    <a href="#/" data-nav="home">Yeni çeviri</a>
+    <a href="#/queue" data-nav="queue">Kuyruk<span id="queue-count" class="badge" hidden></span></a>
+    <a href="#/history" data-nav="history">Geçmiş &amp; Depolama</a>
+  </nav>
+  <div class="top-right">
+    <a href="#/history" id="storage-pill" class="storage-pill" title="Disk kullanımı ve önbellek yönetimi" hidden></a>
+    <span id="demo-badge" class="badge warn" hidden>DEMO · LLM yok</span>
+    <button id="btn-theme" class="btn sm icon-btn" type="button" title="Açık / koyu tema değiştir" aria-label="Tema değiştir">◐</button>
+  </div>
+</header>
+
+<main id="app">
+  <!-- ============================== Ana sayfa ============================== -->
+  <section id="view-home" class="view" hidden>
+    <div class="grid-2">
+      <form id="new-job" class="card" autocomplete="off">
+        <h2>Yeni çeviri</h2>
+        <label id="drop" class="drop" tabindex="0">
+          <input type="file" id="file" accept=".pdf,application/pdf" multiple hidden>
+          <div class="drop-icon" aria-hidden="true">⇪</div>
+          <div class="drop-title">PDF'leri buraya sürükleyin</div>
+          <div class="muted">veya tıklayıp seçin · birden fazla PDF seçilebilir, sırayla çevrilir</div>
+        </label>
+        <div id="file-list" class="file-list" hidden>
+          <div class="fl-head"><span id="fl-summary" class="small"></span><a href="#" id="fl-clear" class="small">Listeyi temizle</a></div>
+          <ol id="fl-items" class="fl-items"></ol>
+        </div>
+
+        <div class="field">
+          <span class="label">Alanlar</span>
+          <div id="domains" class="chips"></div>
+        </div>
+        <div class="row">
+          <label class="field grow">
+            <span class="label">Sayfa aralığı <span class="muted">(boş = tümü)</span></span>
+            <input id="pages" placeholder="ör. 1-3,7" pattern="[0-9,\- ]*">
+          </label>
+          <label class="field">
+            <span class="label">Kaynak dil</span>
+            <select id="source-lang"></select>
+          </label>
+          <label class="field">
+            <span class="label">OCR</span>
+            <select id="ocr"><option value="auto">auto</option><option value="always">always</option><option value="off">off</option></select>
+          </label>
+          <label class="field">
+            <span class="label">LLM profili</span>
+            <select id="profile"><option value="local">local (Ollama)</option><option value="api">api</option></select>
+          </label>
+        </div>
+        <div class="field">
+          <span class="label">Çıktı modu</span>
+          <div class="seg">
+            <label><input type="radio" name="mode" value="mono" checked><span>Tek dilli</span></label>
+            <label><input type="radio" name="mode" value="bi"><span>Yan yana çift dilli</span></label>
+          </div>
+        </div>
+        <div class="field">
+          <span class="label">Tablolar</span>
+          <label class="check"><input type="checkbox" id="translate-tables" checked> <span>Tablo metinlerini çevir
+            <span class="muted small">(başlık ve açıklama hücreleri kendi hücresinde; sayı/parça kodu hücreleri, çizgiler ve renkler aynen kalır)</span></span></label>
+        </div>
+        <div class="field">
+          <span class="label">Görseller</span>
+          <label class="check"><input type="checkbox" id="translate-images" checked> <span>Görsel içi metinleri çevir
+            <span class="muted small">(gömülü ve taranmış diyagram, şekil, CAD çizimlerindeki metin açıklamaları; şema kodları, ölçüler ve dikey yazı aynen kalır)</span></span></label>
+        </div>
+        <div class="field">
+          <span class="label">Sözlük</span>
+          <div class="row">
+            <label class="check"><input type="checkbox" id="auto-glossary" checked> <span>Otomatik kitap sözlüğü
+              <span class="muted small">(karşılıksız yeni terimleri LLM ile çevir)</span></span></label>
+            <label class="field inline">
+              <span class="label small">En fazla terim</span>
+              <input id="max-glossary-terms" type="number" min="0" max="5000" value="150" class="num-in">
+            </label>
+          </div>
+          <label class="check"><input type="checkbox" id="pause-after-glossary"> <span>Çeviriden önce sözlüğü incele
+            <span class="muted small">(analiz + sözlük bitince durur, onayınızla çeviriye geçer)</span></span></label>
+        </div>
+        <div class="field">
+          <span class="label">Depolama</span>
+          <label class="check"><input type="checkbox" id="auto-cleanup" checked> <span>İş bitince ara dosyaları otomatik temizle
+            <span class="muted small">(orijinal kopya ve geçici analiz dosyaları silinir; çevrilmiş PDF ve sözlük saklanır)</span></span></label>
+        </div>
+        <div id="form-error" class="error" hidden></div>
+        <button class="btn primary big" id="submit" type="submit" disabled>Çeviriyi başlat</button>
+      </form>
+
+      <div class="card">
+        <div class="card-head"><h2>Son işler</h2><a href="#/history" class="muted small">tümü →</a></div>
+        <div id="recent" class="job-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== Geçmiş & Depolama ============================== -->
+  <section id="view-queue" class="view" hidden>
+    <div id="queue-note" class="notice" hidden></div>
+    <div class="card">
+      <div class="card-head">
+        <h2>Çeviri kuyruğu</h2>
+        <button class="btn sm danger" id="queue-cancel" type="button" hidden>Sıradakileri iptal et</button>
+      </div>
+      <p class="muted small">İşler paralel değil, sırayla çalışır (8 GB VRAM). Çalışan iş bitince sıradaki başlar.</p>
+      <div id="queue-list" class="job-list"></div>
+    </div>
+  </section>
+
+  <section id="view-history" class="view" hidden>
+    <div class="card storage-card">
+      <div class="card-head">
+        <h2>Depolama ve Önbellek</h2>
+        <span class="muted small">★ Kalıcı kişisel sözlüğünüz (<code id="st-seed-dir">~/.techbook_tr/seeds</code>) asla silinmez</span>
+      </div>
+      <div class="storage-grid">
+        <div class="st-box"><span class="muted small">Toplam kullanım</span><b id="st-total">—</b></div>
+        <div class="st-box"><span class="muted small">İş dosyaları</span><b id="st-jobs">—</b></div>
+        <div class="st-box"><span class="muted small">Temizlenebilir ara dosyalar</span><b id="st-artifacts">—</b></div>
+        <div class="st-box"><span class="muted small">LLM önbelleği</span><b id="st-cache">—</b></div>
+      </div>
+      <div class="storage-actions">
+        <button class="btn" id="st-clean-artifacts" type="button" title="Çevrilmiş PDF'leri ve devam edilebilir (iptal/başarısız) işleri korur; biten işlerin ağır geçici dosyalarını siler">Biten işlerin ara dosyalarını temizle</button>
+        <button class="btn" id="st-clean-cache" type="button" title="Yalnızca LLM yanıt önbelleğini (cache.sqlite) sıfırlar">Yalnızca LLM önbelleğini sıfırla</button>
+        <button class="btn danger" id="st-clean-all" type="button" title="Tamamlanmış/durdurulmuş tüm işleri ve önbelleği kalıcı siler">Tüm bitmiş işleri sil</button>
+        <span id="st-msg" class="small muted"></span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <h2>Geçmiş işler</h2>
+        <span class="muted small" id="hist-count"></span>
+      </div>
+      <div id="history" class="job-list"></div>
+    </div>
+  </section>
+
+  <!-- ============================== İş ============================== -->
+  <section id="view-job" class="view" hidden>
+    <div class="job-head">
+      <div>
+        <div class="muted small"><a href="#/">← Yeni çeviri</a></div>
+        <h1 id="job-title">…</h1>
+        <div id="job-params" class="muted small"></div>
+      </div>
+      <div class="actions">
+        <span id="job-status" class="badge"></span>
+        <button class="btn danger" id="btn-cancel" hidden>■ Durdur</button>
+        <button class="btn" id="btn-resume" hidden>▶ Kaldığı yerden devam et</button>
+        <button class="btn primary" id="btn-approve" hidden>✓ Onayla ve Çeviriye Başla</button>
+        <a class="btn primary" id="btn-download" hidden>⬇ Çevrilmiş PDF</a>
+        <button class="btn" id="btn-prune" hidden title="Geçici analiz dosyalarını ve orijinal kopyayı siler; çevrilmiş PDF ve sözlük korunur">Ara dosyaları temizle</button>
+        <button class="btn danger" id="btn-delete" hidden>Sil</button>
+      </div>
+    </div>
+
+    <nav class="tabs" id="tabs">
+      <button data-tab="monitor" class="active">İzleme</button>
+      <button data-tab="glossary">Sözlük</button>
+      <button data-tab="review">İnceleme <span id="review-count" class="pill" hidden></span></button>
+      <button data-tab="outputs">Çıktılar &amp; QA</button>
+    </nav>
+
+    <!-- İzleme -->
+    <div class="tab" id="tab-monitor">
+      <div class="card">
+        <ol class="stepper" id="stepper"></ol>
+
+        <div class="overall">
+          <div class="overall-top">
+            <div class="pct" id="pct">%0</div>
+            <div class="stats">
+              <div><span class="muted">Geçen</span><b id="elapsed">—</b></div>
+              <div><span class="muted">Tahmini kalan</span><b id="eta">—</b></div>
+              <div><span class="muted">Hız</span><b id="rate">—</b></div>
+            </div>
+          </div>
+          <div class="bar big"><div id="bar" style="width:0%"></div></div>
+        </div>
+
+        <div class="heartbeat" id="hb">
+          <span class="pulse" id="hb-dot"></span>
+          <div>
+            <div><span class="muted">Aktif işlem:</span> <b id="hb-activity">—</b></div>
+            <div class="small muted" id="hb-meta">—</div>
+          </div>
+        </div>
+
+        <div class="counters" id="counters" hidden></div>
+
+        <div class="preview" id="preview" hidden>
+          <span class="label">Son çevrilen</span>
+          <div id="preview-text"></div>
+        </div>
+
+        <div id="awaiting" class="summary bad" hidden>
+          <b>Sözlük onayınızı bekliyor.</b> Analiz ve sözlük hazır; çeviri başlamadı.
+          <a href="#" id="awaiting-go">Sözlük sekmesinde terimleri inceleyin</a>, düzeltin ve
+          “Onayla ve Çeviriye Başla”ya basın.
+        </div>
+        <div id="job-error" class="error" hidden></div>
+        <div id="job-summary" class="summary" hidden></div>
+      </div>
+
+      <details class="card log" id="log-box" open>
+        <summary>
+          <span>Canlı olay günlüğü <span class="muted small" id="log-count"></span></span>
+          <label class="small muted" onclick="event.stopPropagation()"><input type="checkbox" id="autoscroll" checked> otomatik kaydır</label>
+        </summary>
+        <ol id="log"></ol>
+      </details>
+    </div>
+
+    <!-- Sözlük -->
+    <div class="tab" id="tab-glossary" hidden>
+      <div class="card">
+        <div class="card-head">
+          <h2>Kitap sözlüğü <span class="muted small" id="g-count"></span></h2>
+          <div class="actions">
+            <input id="g-filter" placeholder="Ara…" class="search">
+            <label class="small"><input type="checkbox" id="g-only-book" checked> yalnızca kitapta geçenler</label>
+            <button class="btn" id="g-add">+ Terim</button>
+          </div>
+        </div>
+        <p class="muted small">Hedefi değiştirilen terimler kilitlenir (insan onayı). Kayıttan sonra
+          “PDF'i yeniden üret” mevcut çevirileri LLM'e gitmeden günceller. ★ ile terim, kalıcı
+          kişisel sözlüğünüze (<code id="g-seed-dir">~/.techbook_tr/seeds</code>) eklenir ve sonraki
+          kitaplarda otomatik gelir.</p>
+        <div class="table-wrap">
+          <table class="tbl" id="g-table">
+            <thead><tr><th>Kaynak</th><th>Hedef (TR)</th><th>Politika</th><th class="num">Sıklık</th><th>Köken</th><th>Kilit</th><th>Not</th><th title="Kalıcı sözlüğe ekle">★</th><th></th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="editor-actions">
+          <span id="g-msg" class="small muted"></span>
+          <button class="btn" id="g-seed" title="Kilitli (onaylı) terimleri ~/.techbook_tr/seeds altına kaydeder">★ Onaylıları kalıcı sözlüğe kaydet</button>
+          <button class="btn" id="g-save">Kaydet</button>
+          <button class="btn primary" id="g-rerender">Kaydet ve PDF'i yeniden üret (--resume)</button>
+          <button class="btn primary" id="g-approve" hidden>Kaydet, Onayla ve Çeviriye Başla</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- İnceleme -->
+    <div class="tab" id="tab-review" hidden>
+      <div class="card">
+        <div class="card-head">
+          <h2>İncelemeye düşen bloklar <span class="muted small" id="r-count"></span></h2>
+          <div class="actions">
+            <label class="small"><input type="checkbox" id="r-only-pending"> yalnızca bekleyenler</label>
+          </div>
+        </div>
+        <div id="r-list" class="review-list"></div>
+        <div class="editor-actions">
+          <span id="r-msg" class="small muted"></span>
+          <button class="btn" id="r-save">Kaydet</button>
+          <button class="btn primary" id="r-rerender">Kaydet ve PDF'i yeniden üret (--resume)</button>
+          <button class="btn" id="r-retry" title="Doğrulamadan geçemeyen birimleri önbelleksiz yeniden çevirir">Başarısız birimleri yeniden çevir</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Çıktılar -->
+    <div class="tab" id="tab-outputs" hidden>
+      <div class="card">
+        <h2>Çıktılar</h2>
+        <div class="out-links" id="out-links"></div>
+      </div>
+      <div class="card" id="qa-card" hidden>
+        <h2>QA görselleri</h2>
+        <div class="thumbs" id="qa-images"></div>
+      </div>
+      <div class="card" id="pages-card" hidden>
+        <div class="card-head">
+          <h2>Sayfa önizleme</h2>
+          <div class="pager">
+            <button class="btn" id="pg-prev">‹</button>
+            <input id="pg-n" type="number" min="1" value="1"> <span class="muted" id="pg-total"></span>
+            <button class="btn" id="pg-next">›</button>
+          </div>
+        </div>
+        <div class="page-view"><img id="pg-img" alt="sayfa önizleme"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<template id="tpl-job-row">
+  <a class="job-row">
+    <div class="jr-main"><b class="jr-name"></b><span class="muted small jr-meta"></span></div>
+    <div class="jr-side"><span class="badge jr-status"></span><div class="bar small"><div></div></div></div>
+  </a>
+</template>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

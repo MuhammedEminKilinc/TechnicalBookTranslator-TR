@@ -1,0 +1,6242 @@
+{
+  "version": 1,
+  "domain": {
+    "domain": "manufacturing",
+    "rule_profiles": [
+      "manufacturing"
+    ],
+    "subdomains": [],
+    "audience": null,
+    "tone": "neutral",
+    "style_notes": [
+      "İmalat, kalıphane, soğuk ekstrüzyon, dövme ve pres teknolojileri"
+    ]
+  },
+  "entries": [
+    {
+      "source": "alloy steel",
+      "target": "alaşımlı çelik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "annealing",
+      "target": "tavlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "area reduction ratio",
+      "target": "kesit daralma oranı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "assembly",
+      "target": "montaj",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "backing plate",
+      "target": "altlık plakası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "backward extrusion",
+      "target": "geri ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "bar stock",
+      "target": "çubuk",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "bearing steel",
+      "target": "rulman çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Biegeumformen",
+      "target": "eğme şekillendirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "billet",
+      "target": "kütük",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "blank",
+      "target": "kesilmiş parça",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "bolster",
+      "target": "pres tablası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "carbon steel",
+      "target": "karbon çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "carburizing",
+      "target": "sementasyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "cemented carbide",
+      "target": "sinterlenmiş karbür",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "clearance",
+      "target": "boşluk",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "coating",
+      "target": "kaplama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "cold extrusion",
+      "target": "soğuk ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "cold forging",
+      "target": "soğuk dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "cold forming",
+      "target": "soğuk",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "combined extrusion",
+      "target": "birleşik ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "crack",
+      "target": "çatlak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "crystal structure",
+      "target": "kristal yapı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "defect",
+      "target": "kusur",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "die",
+      "target": "kalıp",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "die insert",
+      "target": "kalıp eki",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "die life",
+      "target": "kalıp ömrü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "die set",
+      "target": "kalıp seti",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "die steel",
+      "target": "kalıp çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "dimension",
+      "target": "ölçü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "dislocation",
+      "target": "dislokasyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "draft angle",
+      "target": "çekme açısı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "drawing",
+      "target": "teknik resim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Druckumformen",
+      "target": "basma şekillendirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Eisen",
+      "target": "demir",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "ejector",
+      "target": "itici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ejector pin",
+      "target": "itici pim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "elastic deformation",
+      "target": "elastik şekil değiştirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "electrical discharge machining",
+      "target": "elektro erozyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "extrusion ratio",
+      "target": "ekstrüzyon oranı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "fastener",
+      "target": "bağlantı elemanı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "fatigue",
+      "target": "yorulma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "feeding",
+      "target": "besleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "female die",
+      "target": "dişi kalıp",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "flash",
+      "target": "çapak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Fließgrenze",
+      "target": "akma sınırı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Fließkurve",
+      "target": "akma eğrisi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Fließpressen",
+      "target": "akıtarak ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Fließspannung",
+      "target": "akma gerilmesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "forging",
+      "target": "dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "forming force",
+      "target": "şekillendirme kuvveti",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "forward extrusion",
+      "target": "ileri ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Gesenkschmieden",
+      "target": "kalıpta dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "grain",
+      "target": "tane",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "grain boundary",
+      "target": "tane sınırı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "grinding",
+      "target": "taşlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "guide bushing",
+      "target": "kılavuz burç",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "guide post",
+      "target": "kılavuz kolon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "hardness",
+      "target": "sertlik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "heat treatment",
+      "target": "ısıl işlem",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "high speed steel",
+      "target": "yüksek hız çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "hot extrusion",
+      "target": "sıcak ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "hot forging",
+      "target": "sıcak dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "hot forming",
+      "target": "sıcak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "hydraulic balancer",
+      "target": "hidrolik dengeleyici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "hydraulic press",
+      "target": "hidrolik pres",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "interference fit",
+      "target": "sıkı geçme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Kaltumformen",
+      "target": "soğuk şekillendirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Kragenziehen",
+      "target": "yaka çekme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "lower knockout",
+      "target": "alt itici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "lubricant",
+      "target": "yağlayıcı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "lubrication",
+      "target": "yağlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "machining",
+      "target": "işleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "mechanical press",
+      "target": "mekanik pres",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "milling",
+      "target": "frezeleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "multi-station former",
+      "target": "çok istasyonlu dövme makinesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "nitriding",
+      "target": "nitrürleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "normalizing",
+      "target": "normalleştirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "part",
+      "target": "parça",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "phosphating",
+      "target": "fosfatlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "plastic deformation",
+      "target": "plastik şekil değiştirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "polishing",
+      "target": "parlatma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "precision forging",
+      "target": "hassas dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "preforming",
+      "target": "ön dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "press",
+      "target": "pres",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "prestress ring",
+      "target": "ön gerilmeli halka",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "punch",
+      "target": "zımba",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "quality control",
+      "target": "kalite kontrol",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "quenching",
+      "target": "su verme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ram",
+      "target": "kafa",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Raumtemperatur",
+      "target": "oda sıcaklığı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Reibungszahl",
+      "target": "sürtünme katsayısı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "reinforcing ring",
+      "target": "takviye halkası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Rockwell hardness",
+      "target": "rockwell sertliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Schubspannung",
+      "target": "kayma gerilmesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Schubumformen",
+      "target": "kayma şekillendirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "servo press",
+      "target": "servo pres",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "shear stress",
+      "target": "kesme gerilmesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "shearing",
+      "target": "kesme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "shrink fit",
+      "target": "sıcak geçme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "shut height",
+      "target": "kapalı yükseklik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "slide",
+      "target": "kafa",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "slip plane",
+      "target": "kayma düzlemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "slip system",
+      "target": "kayma sistemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "soap coating",
+      "target": "sabunlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "spheroidizing annealing",
+      "target": "küreselleştirme tavlaması",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Stahl",
+      "target": "çelik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "stainless steel",
+      "target": "paslanmaz çelik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "stamping",
+      "target": "sac şekillendirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Stauchen",
+      "target": "basma (kafalama)",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Stauchkörper",
+      "target": "basma cismi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Stauchversuch",
+      "target": "basma deneyi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "strain rate",
+      "target": "şekil değiştirme hızı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "stress",
+      "target": "gerilme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "stress relief annealing",
+      "target": "gerilim giderme tavlaması",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "stripper",
+      "target": "sıyırıcı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "stroke",
+      "target": "strok",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "surface roughness",
+      "target": "yüzey pürüzlülüğü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "surface treatment",
+      "target": "yüzey işlemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "temperature",
+      "target": "sıcaklık",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "tempering",
+      "target": "menevişleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "tensile strength",
+      "target": "çekme dayanımı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Tiefziehen",
+      "target": "derin çekme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "tonnage",
+      "target": "tonaj",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "tool steel",
+      "target": "takım çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "transfer system",
+      "target": "transfer sistemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "turning",
+      "target": "tornalama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Umformarbeit",
+      "target": "şekillendirme işi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Umformen",
+      "target": "şekillendirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Umformgrad",
+      "target": "şekil değiştirme derecesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Umformkraft",
+      "target": "şekillendirme kuvveti",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Umformung",
+      "target": "şekillendirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Umformverfahren",
+      "target": "şekillendirme yöntemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Umformwirkungsgrad",
+      "target": "şekillendirme verimi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "unverformt",
+      "target": "şekillendirilmemiş",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "upper knockout",
+      "target": "üst itici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "upsetting",
+      "target": "yığma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Vergleichsumformgrad",
+      "target": "eşdeğer şekil değiştirme derecesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Walzen",
+      "target": "haddeleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "warm forging",
+      "target": "ılık dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "warm forming",
+      "target": "ılık",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Warmumformen",
+      "target": "sıcak şekillendirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "wear",
+      "target": "aşınma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Werkstoff",
+      "target": "malzeme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Werkstück",
+      "target": "iş parçası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "wire",
+      "target": "tel",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "wire EDM",
+      "target": "tel erozyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "wire rod",
+      "target": "filmaşin",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "work hardening",
+      "target": "pekleşme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "yield strength",
+      "target": "akma dayanımı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "yield stress",
+      "target": "akma gerilmesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Zugdruckumformen",
+      "target": "çekme-basma şekillendirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Zugfestigkeit",
+      "target": "çekme dayanımı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Zugumformen",
+      "target": "çekme şekillendirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "しまりばめ",
+      "target": "sıkı geçme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "すべり系",
+      "target": "kayma sistemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "すべり面",
+      "target": "kayma düzlemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "せん断",
+      "target": "kesme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "せん断応力",
+      "target": "kesme gerilmesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ひずみ速度",
+      "target": "şekil değiştirme hızı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "エジェクタピン",
+      "target": "itici pim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ガイドブッシュ",
+      "target": "kılavuz burç",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ガイドポスト",
+      "target": "kılavuz kolon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "クリアランス",
+      "target": "boşluk",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "コーティング",
+      "target": "kaplama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "サーボプレス",
+      "target": "servo pres",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "シャットハイト",
+      "target": "kapalı yükseklik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ステンレス鋼",
+      "target": "paslanmaz çelik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ストリッパー",
+      "target": "sıyırıcı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ストローク",
+      "target": "strok",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "スライド",
+      "target": "kafa",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ダイ",
+      "target": "dişi kalıp",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ダイセット",
+      "target": "kalıp seti",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "トランスファー装置",
+      "target": "transfer sistemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "トン数",
+      "target": "tonaj",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "バリ",
+      "target": "çapak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "パンチ",
+      "target": "zımba",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ファスナー",
+      "target": "bağlantı elemanı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "フライス加工",
+      "target": "frezeleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "プレス",
+      "target": "pres",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "リン酸塩処理",
+      "target": "fosfatlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ロックウェル硬さ",
+      "target": "rockwell sertliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ワイヤ",
+      "target": "tel",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "ワイヤ放電加工",
+      "target": "tel erozyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "上ノックアウト",
+      "target": "üst itici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "上顶出器",
+      "target": "üst itici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "上顶杆",
+      "target": "üst itici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "下ノックアウト",
+      "target": "alt itici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "下顶出器",
+      "target": "alt itici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "下顶杆",
+      "target": "alt itici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "不锈钢",
+      "target": "paslanmaz çelik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "亀裂",
+      "target": "çatlak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "予備鍛造",
+      "target": "ön dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "传送机构",
+      "target": "transfer sistemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "传递机构",
+      "target": "transfer sistemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "伺服压力机",
+      "target": "servo pres",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "位错",
+      "target": "dislokasyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "供給",
+      "target": "besleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "入れ子",
+      "target": "kalıp eki",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "冲头",
+      "target": "zımba",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "冷挤压",
+      "target": "soğuk ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "冷锻",
+      "target": "soğuk dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "冷镦",
+      "target": "soğuk dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "冷間",
+      "target": "soğuk",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "冷間押出し",
+      "target": "soğuk ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "冷間鍛造",
+      "target": "soğuk dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "凸模",
+      "target": "zımba",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "凹型",
+      "target": "dişi kalıp",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "凹模",
+      "target": "dişi kalıp",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "切断",
+      "target": "kesme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "前方押出し",
+      "target": "ileri ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "剪切",
+      "target": "kesme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "剪切应力",
+      "target": "kesme gerilmesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "加固环",
+      "target": "takviye halkası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "加工硬化",
+      "target": "pekleşme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "卸料板",
+      "target": "sıyırıcı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "压力机",
+      "target": "pres",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "去应力退火",
+      "target": "gerilim giderme tavlaması",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "反挤压",
+      "target": "geri ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "合金鋼",
+      "target": "alaşımlı çelik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "合金钢",
+      "target": "alaşımlı çelik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "吨位",
+      "target": "tonaj",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "品質管理",
+      "target": "kalite kontrol",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "回火",
+      "target": "menevişleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "図面",
+      "target": "teknik resim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "图纸",
+      "target": "teknik resim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "坯料",
+      "target": "kütük",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "垫板",
+      "target": "altlık plakası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "塑性变形",
+      "target": "plastik şekil değiştirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "塑性変形",
+      "target": "plastik şekil değiştirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "复合挤压",
+      "target": "birleşik ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "多工位冷镦机",
+      "target": "çok istasyonlu dövme makinesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "多段フォーマー",
+      "target": "çok istasyonlu dövme makinesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "寸法",
+      "target": "ölçü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "导套",
+      "target": "kılavuz burç",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "导柱",
+      "target": "kılavuz kolon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "尺寸",
+      "target": "ölçü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "屈服应力",
+      "target": "akma gerilmesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "屈服强度",
+      "target": "akma dayanımı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "工具鋼",
+      "target": "takım çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "工具钢",
+      "target": "takım çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "应力",
+      "target": "gerilme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "应变速率",
+      "target": "şekil değiştirme hızı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "引張強さ",
+      "target": "çekme dayanımı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "弹性变形",
+      "target": "elastik şekil değiştirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "弾性変形",
+      "target": "elastik şekil değiştirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "当て板",
+      "target": "altlık plakası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "後方押出し",
+      "target": "geri ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "応力",
+      "target": "gerilme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "応力除去焼なまし",
+      "target": "gerilim giderme tavlaması",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "成形力",
+      "target": "şekillendirme kuvveti",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "抗拉强度",
+      "target": "çekme dayanımı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "抛光",
+      "target": "parlatma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "抜き勾配",
+      "target": "çekme açısı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "押出し比",
+      "target": "ekstrüzyon oranı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "拔模斜度",
+      "target": "çekme açısı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "挤压比",
+      "target": "ekstrüzyon oranı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "据え込み",
+      "target": "yığma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "摩耗",
+      "target": "aşınma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "放電加工",
+      "target": "elektro erozyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "断面收缩率",
+      "target": "kesit daralma oranı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "断面減少率",
+      "target": "kesit daralma oranı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "旋削",
+      "target": "tornalama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "晶体结构",
+      "target": "kristal yapı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "晶界",
+      "target": "tane sınırı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "晶粒",
+      "target": "tane",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "机械加工",
+      "target": "işleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "棒料",
+      "target": "çubuk",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "棒材",
+      "target": "çubuk",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "模具",
+      "target": "kalıp",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "模具寿命",
+      "target": "kalıp ömrü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "模具钢",
+      "target": "kalıp çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "模架",
+      "target": "kalıp seti",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "機械プレス",
+      "target": "mekanik pres",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "機械加工",
+      "target": "işleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "欠陥",
+      "target": "kusur",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "正挤压",
+      "target": "ileri ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "正火",
+      "target": "normalleştirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "毛坯",
+      "target": "kesilmiş parça",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "油圧バランサー",
+      "target": "hidrolik dengeleyici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "油圧プレス",
+      "target": "hidrolik pres",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "洛氏硬度",
+      "target": "rockwell sertliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "浸炭",
+      "target": "sementasyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "涂层",
+      "target": "kaplama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "润滑",
+      "target": "yağlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "润滑剂",
+      "target": "yağlayıcı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "液压平衡器",
+      "target": "hidrolik dengeleyici",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "液压机",
+      "target": "hidrolik pres",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "淬火",
+      "target": "su verme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "渗氮",
+      "target": "nitrürleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "渗碳",
+      "target": "sementasyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "温度",
+      "target": "sıcaklık",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "温锻",
+      "target": "ılık dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "温間",
+      "target": "ılık",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "温間鍛造",
+      "target": "ılık dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "滑块",
+      "target": "kafa",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "滑移系",
+      "target": "kayma sistemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "滑移面",
+      "target": "kayma düzlemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "潤滑",
+      "target": "yağlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "潤滑剤",
+      "target": "yağlayıcı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "炭素鋼",
+      "target": "karbon çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "热处理",
+      "target": "ısıl işlem",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "热套",
+      "target": "sıcak geçme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "热挤压",
+      "target": "sıcak ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "热锻",
+      "target": "sıcak dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "焼きばめ",
+      "target": "sıcak geçme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "焼ならし",
+      "target": "normalleştirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "焼入れ",
+      "target": "su verme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "焼戻し",
+      "target": "menevişleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "焼鈍",
+      "target": "tavlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "熱処理",
+      "target": "ısıl işlem",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "熱間",
+      "target": "sıcak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "熱間押出し",
+      "target": "sıcak ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "熱間鍛造",
+      "target": "sıcak dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "球化退火",
+      "target": "küreselleştirme tavlaması",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "球状化焼鈍",
+      "target": "küreselleştirme tavlaması",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "电火花加工",
+      "target": "elektro erozyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "疲劳",
+      "target": "yorulma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "疲労",
+      "target": "yorulma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "皂化处理",
+      "target": "sabunlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "盘条",
+      "target": "filmaşin",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "石鹸処理",
+      "target": "sabunlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "研削",
+      "target": "taşlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "研磨",
+      "target": "parlatma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "硬さ",
+      "target": "sertlik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "硬度",
+      "target": "sertlik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "硬质合金",
+      "target": "sinterlenmiş karbür",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "碳素钢",
+      "target": "karbon çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "磨削",
+      "target": "taşlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "磨损",
+      "target": "aşınma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "磷化",
+      "target": "fosfatlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "窒化",
+      "target": "nitrürleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "精密鍛造",
+      "target": "hassas dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "精密锻造",
+      "target": "hassas dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "紧固件",
+      "target": "bağlantı elemanı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "組立",
+      "target": "montaj",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "結晶構造",
+      "target": "kristal yapı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "結晶粒",
+      "target": "tane",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "結晶粒界",
+      "target": "tane sınırı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "線材",
+      "target": "filmaşin",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "締結部品",
+      "target": "bağlantı elemanı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "线切割",
+      "target": "tel erozyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "线材",
+      "target": "tel",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "缺陷",
+      "target": "kusur",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "脱模斜度",
+      "target": "çekme açısı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "行程",
+      "target": "strok",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "表面処理",
+      "target": "yüzey işlemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "表面处理",
+      "target": "yüzey işlemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "表面粗さ",
+      "target": "yüzey pürüzlülüğü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "表面粗糙度",
+      "target": "yüzey pürüzlülüğü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "裂纹",
+      "target": "çatlak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "装配",
+      "target": "montaj",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "補強リング",
+      "target": "takviye halkası",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "複合押出し",
+      "target": "birleşik ekstrüzyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "质量控制",
+      "target": "kalite kontrol",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "超硬合金",
+      "target": "sinterlenmiş karbür",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "転位",
+      "target": "dislokasyon",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "軸受鋼",
+      "target": "rulman çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "车削",
+      "target": "tornalama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "轴承钢",
+      "target": "rulman çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "过盈配合",
+      "target": "sıkı geçme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "退火",
+      "target": "tavlama",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "送料",
+      "target": "besleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "部品",
+      "target": "parça",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "金型",
+      "target": "kalıp",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "金型寿命",
+      "target": "kalıp ömrü",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "金型鋼",
+      "target": "kalıp çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "鋼線",
+      "target": "tel",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "鍛造",
+      "target": "dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "钢丝",
+      "target": "tel",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "铣削",
+      "target": "frezeleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "锻造",
+      "target": "dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "镦粗",
+      "target": "yığma",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "镶件",
+      "target": "kalıp eki",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "闭合高度",
+      "target": "kapalı yükseklik",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "间隙",
+      "target": "boşluk",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "降伏強さ",
+      "target": "akma dayanımı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "降伏応力",
+      "target": "akma gerilmesi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "零件",
+      "target": "parça",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "顶出",
+      "target": "itme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "顶杆",
+      "target": "itici pim",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "预应力圈",
+      "target": "ön gerilmeli halka",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "预镦",
+      "target": "ön dövme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "飞边",
+      "target": "çapak",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "高速度鋼",
+      "target": "yüksek hız çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "高速钢",
+      "target": "yüksek hız çeliği",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ]
+    },
+    {
+      "source": "Pilgerschrittwalzen",
+      "target": "pilger adımlı haddeleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Pilgerschrittwalzverfahren",
+      "target": "pilger adımlı haddeleme yöntemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Hohlkörper",
+      "target": "içi boş gövde",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Walzverfahren",
+      "target": "haddeleme yöntemi",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Schubfestigkeit",
+      "target": "kayma dayanımı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Schubfließgrenze",
+      "target": "kayma akma sınırı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Rohre",
+      "target": "borular",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "nahtlose Rohre",
+      "target": "dikişsiz borular",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Bild",
+      "target": "Şekil",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Pilgerschritt",
+      "target": "pilger adımı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Pilgerschrittverfahren",
+      "target": "pilger adımlı yöntem",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Aksialwalzen",
+      "target": "eksenel haddeleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Längswalzen",
+      "target": "boyuna haddeleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Schrägwalzen",
+      "target": "eğik haddeleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Querwalzen",
+      "target": "enine haddeleme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "nahtlos",
+      "target": "dikişsiz",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "nahtlose",
+      "target": "dikişsiz",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "nahtloser",
+      "target": "dikişsiz",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "dünnwandig",
+      "target": "ince cidarlı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "dünnwandige",
+      "target": "ince cidarlı",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Draht",
+      "target": "tel",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Massivumformen",
+      "target": "hacim şekillendirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Blechumformen",
+      "target": "sac şekillendirme",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Einfluss",
+      "target": "etki",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    },
+    {
+      "source": "Plastometer",
+      "target": "plastometre",
+      "policy": "fixed",
+      "pos": null,
+      "case_sensitive": false,
+      "note": null,
+      "frequency": 0,
+      "first_seen_block": null,
+      "locked": true,
+      "origin": "seed",
+      "domains": [
+        "manufacturing"
+      ],
+      "lang": "de"
+    }
+  ]
+}
